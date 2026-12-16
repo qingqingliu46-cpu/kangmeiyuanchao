@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="沿时间线阅读1950—1953年抗美援朝战争史，查阅战役、人物、地图与可下载数据。">
+<title>山河记忆｜抗美援朝战争档案展</title>
+<link rel="stylesheet" href="style.css">
+<script src="history-data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#chapter">跳到章节</a>
+<header class="site-header">
+  <a class="brand" href="#" aria-label="山河记忆首页"><span class="seal" aria-hidden="true">山河<br>记忆</span><span><b>山河记忆</b><small>抗美援朝战争档案展</small></span></a>
+  <nav aria-label="站点导航"><a href="#timeline">时间线</a><button type="button" id="open-sources">史料索引</button></nav>
+</header>
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <img src="images/armistice.jpg" alt="" fetchpriority="high">
+    <div class="hero-content"><p class="hero-kicker"><span></span>1950 — 1953</p><h1 id="hero-title">山河记忆</h1><p class="hero-sub">抗美援朝战争档案展</p><p class="hero-text">从朝鲜战争爆发到板门店签字，沿时间线阅读战争进程、人物与史料。</p><a class="hero-link" href="#timeline">进入时间线</a></div>
+    <a class="hero-caption" target="_blank" rel="noopener noreferrer" href="https://commons.wikimedia.org/wiki/File:Korean_War_armistice_agreement_1953.jpg">档案照片 · 1953 年板门店签字现场</a>
+  </section>
+  <div class="exhibit" id="timeline">
+    <aside class="sidebar" aria-label="历史时间轴"><div class="aside-inner"><div class="aside-heading"><h2>历史时间线</h2><span>1950—1953</span></div><nav id="chapter-nav" aria-label="选择历史章节"></nav></div></aside>
+    <section class="reading" id="chapter" tabindex="-1" aria-label="当前章节">
+      <div id="chapter-content"></div>
+    </section>
+  </div>
+</main>
+<footer><span>山河记忆</span><span>抗美援朝战争档案展 · 1950—1953</span></footer>
+<dialog id="source-dialog" aria-labelledby="source-title"><div class="dialog-head"><h2 id="source-title">史料索引</h2><form method="dialog"><button aria-label="关闭史料索引">关闭</button></form></div><ul id="source-index"></ul></dialog>
+<noscript><p class="no-script">请启用 JavaScript 查看交互时间线和数据图表。</p></noscript>
+</body>
+</html>
